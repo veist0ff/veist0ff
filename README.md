@@ -1,5 +1,5 @@
 <h1 align="center">Yo, I'm veist0ff</h1>
-<p align="center">Aka veist, aka the guy who codes stuff sometimes. Powered by coffee and Stark Industries tech.</p>
+<p align="center">Aka Ilya, aka the guy who codes stuff sometimes. Powered by coffee and Stark Industries tech.</p>
 
 <p align="center">
   <a href="https://t.me/veist0ff"><img src="https://img.shields.io/badge/TG-%40veist0ff-blue" alt="TG Profile" /></a>
