@@ -13,15 +13,14 @@
 - 📫 Reach me on [TG](https://t.me/veist0ff).
 
 ### ⚙️ My Arsenal
-[![My Skills](https://skillicons.dev/icons?i=js,cs,git,github,mysql,nginx,vscode,windows&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,cs,git,github,mysql,nginx,vscode,java,windows&theme=dark)](https://skillicons.dev)
 
 ### 📊 Stark Industries Metrics
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veist0ff&show_icons=true&theme=radical&custom_title=veist0ff's+Metrics)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veist0ff&layout=compact&theme=radical)
 
 ### 🧠 Current Mission
-- Building a [J.A.R.V.I.S](#) to automate my life.
-- Learning Java.
+- Building a Novella.
 
 ### Profile views
 ![veist0ff](https://count.getloli.com/get/@veist0ff?theme=rule34)
