@@ -1,30 +1,46 @@
-<h1 align="center">Yo, I'm veist0ff</h1>
-<p align="center">Aka Ilya, aka the guy who codes stuff sometimes. Powered by coffee and Stark Industries tech.</p>
+# VEIST0FF. · ヴェイスト
 
-<p align="center">
-  <a href="https://t.me/veist0ff"><img src="https://img.shields.io/badge/TG-%40veist0ff-blue" alt="TG Profile" /></a>
-</p>
+**Independent developer** · Game & software development
+
+![A quiet railway crossing beneath summer clouds.](assets/railway-crossing.jpg)
+
+## About me.
+
+`CHAPTER 01`　自己紹介
+
+I’m an independent developer and the creator of SteelCRPT. I build original games and software, with a particular interest in telling stories through games.
+
+## Current project.
+
+`CHAPTER 02`　開発中
+
+### BLUE SUMMER · ブルーサマー
+
+![A young woman looks out over a seaside town from a hillside road.](assets/blue-summer.jpg)
+
+An original romantic mystery visual novel set in a small Japanese coastal town.
+
+**Engine** · Ren'Py  
+**Platforms** · PC / Android / iOS  
+**Status** · In development
+
+## Tech stack.
+
+`CHAPTER 03`　技術
+
+| | Technologies |
+| --- | --- |
+| **Languages** | `Python` · `C#` · `JavaScript` · `Java` |
+| **Engines** | `Ren'Py` · `Unity` |
+| **Tools** | `MySQL` · `Apache` · `VS Code` |
+
+## Contact.
+
+`CHAPTER 04`　連絡先
+
+Telegram · [@veist0ff](https://t.me/veist0ff)
 
 ---
 
-### 🚀 About Me
-- 💻 Self-proclaimed "dumb programmer".
-- 🦾 Inspired by Tony Stark — "I am Iron Man" vibes only.
-- 📫 Reach me on [TG](https://t.me/veist0ff).
-
-### ⚙️ My Arsenal
-[![My Skills](https://skillicons.dev/icons?i=js,cs,git,github,mysql,nginx,vscode,java,windows&theme=dark)](https://skillicons.dev)
-
-### 📊 Stark Industries Metrics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veist0ff&show_icons=true&theme=radical&custom_title=veist0ff's+Metrics)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veist0ff&layout=compact&theme=radical)
-
-### 🧠 Current Mission
-- Building a Novella.
-
-### Profile views
-![veist0ff](https://count.getloli.com/get/@veist0ff?theme=rule34)
-
-<p align="center">
-  <i>"Genius, billionaire, playboy, philanthropist." — Tony Stark</i>
-</p>
+*To be continued…*　つづく  
+SteelCRPT / 2026
